@@ -12,7 +12,7 @@ test('metadata 不含已废弃的 version 字段', () => {
     assert.equal(Object.hasOwn(metadata, 'version'), false);
     assert.equal(metadata.uuid, 'nextsidebar@github.com');
     assert.equal(metadata.url, 'https://github.com/surfincanoy/NextSidebar');
-    assert.deepEqual(metadata['shell-version'], ['51']);
+    assert.deepEqual(metadata['shell-version'], ['50', '51']);
 });
 
 test('安装脚本会先清掉旧的 src 文件再复制', () => {
